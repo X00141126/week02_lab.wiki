@@ -35,8 +35,8 @@ A few Markdown codes I've learned today:
 
 | Markdown |   Code   |
 |---------: | -------- |
-| Bold     | \*\*text\*\*|
-| Italic   | \_text\_|
+| Bold     | \**text**|
+| Italic   | \_text_|
 | H1       | # |
 | Links | \[text](link)|
 
