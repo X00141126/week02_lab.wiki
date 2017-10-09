@@ -1,3 +1,17 @@
+A few Markdown codes I've learned today:  
+
+| Markdown |   Code   |
+|---------: | -------- |
+| Bold     | \*\*text\*\*|
+| Italic   | \_text_ OR \*text\*|
+| Strikethrough | \~\~text\~\~|
+| Code | \`text\`|
+| Code | \`\`\`language|
+| H1       | # |
+| Links | \[text](link)|
+| Lists | \* - OR \* 1.| -> nested lists are available
+
+
 ### Definition
 According to Bourque and Fairley [1] software testing can be defined as
 
@@ -31,17 +45,7 @@ Loops in java:
 ```
 ![Java Icon](https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/1200px-Java_programming_language_logo.svg.png)
 
-A few Markdown codes I've learned today:  
 
-| Markdown |   Code   |
-|---------: | -------- |
-| Bold     | \*\*text\*\*|
-| Italic   | \_text_ OR \*text\*|
-| Strikethrough | \~\~text\~\~|
-| Code | \`text\`|
-| Code | \`\`\`language|
-| H1       | # |
-| Links | \[text](link)|
 
 ___
 **[1]** Computer, I., 2017. _Guide to the Software Engineering Body of Knowledge (Swebok(r))_. IEEE Computer Society Press.
