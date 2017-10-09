@@ -37,7 +37,9 @@ A few Markdown codes I've learned today:
 |---------: | -------- |
 | Bold     | \*\*text\*\*|
 | Italic   | \_text_ OR \*text\*|
-| Strikethrough | \~~text~~|
+| Strikethrough | \~\~text\~\~|
+| Code | \`text\`|
+| Code | \`\`\`language|
 | H1       | # |
 | Links | \[text](link)|
 
