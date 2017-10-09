@@ -38,7 +38,7 @@ A few Markdown codes I've learned today:
 | Bold     | \*\*text\*\*|
 | Italic   | \_text\_|
 | H1       | # |
-| Links | [text](link)|
+| Links | \[text](link)|
 
 ___
 **[1]** Computer, I., 2017. _Guide to the Software Engineering Body of Knowledge (Swebok(r))_. IEEE Computer Society Press.
